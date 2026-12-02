@@ -14,27 +14,26 @@ A responsive personal portfolio showcasing my web development skills, education,
 - Semantic navigation with smooth scrolling
 - About, expertise, education, projects, contact, and footer sections
 - Project cards for ClarityGrid, ShopNest, and Fee Manager
-- Local project preview images and portfolio screenshots
-- Smooth card interactions, scroll reveals, and reduced-motion support
+- Local project preview images and smooth card interactions
+- Scroll reveals with reduced-motion support
 - Contact form interface (requires a form service or backend to send messages)
 
 ## Project structure
 
 ```text
 afaq532-portfolio/
-??? index.html
-??? style.css
-??? images/
-??? desktop/
-??? mobile/
-??? report/
-??? README.md
+|-- index.html
+|-- style.css
+|-- README.md
+|-- images/
+`-- report/
+    `-- Afaq-Alam-Task-01-Portfolio-Report.pdf
 ```
 
 ## Run locally
 
 Open `index.html` in a web browser.
 
-## Screenshots and report
+## Report
 
-The `desktop/` and `mobile/` folders contain portfolio screenshots. Project previews and the profile image are in `images/`. The `report/` folder contains the editable task report.
+The PDF report includes the project description, code excerpts, project previews, and desktop and mobile portfolio screenshots.
