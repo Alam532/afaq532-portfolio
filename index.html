@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Afaq Alam — full-stack developer building reliable web products.">
     <title>Afaq Alam — Full-Stack Developer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23d5fa69'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' text-anchor='middle' fill='%23111d1a'%3EA%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -16,8 +17,9 @@
             <a class="brand" href="#home" aria-label="Afaq Alam home"><span class="brand-mark">A</span><span>Afaq Alam</span></a>
             <nav aria-label="Main navigation">
                 <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Expertise</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#education">Education</a></li>
                     <li><a href="#projects">Projects</a></li>
                 </ul>
@@ -44,15 +46,15 @@
                     </dl>
                 </div>
 
-                <div class="hero-portrait" aria-label="Portrait of Afaq Alam">
+                <div class="hero-portrait">
                     <div class="portrait-bg"></div>
                     <div class="portrait-image"><img src="images/profile.jpg" alt="Afaq Alam, full-stack developer"></div>
                     <div class="portrait-caption"><strong>Afaq Alam</strong><span>Full-stack developer</span></div>
                     <div class="availability"><i></i> Available for work</div>
-                    <div class="portrait-orbit orbit-one"></div>
-                    <div class="portrait-orbit orbit-two"></div>
-                    <div class="stack-tag tag-node">Node.js</div>
-                    <div class="stack-tag tag-react">React</div>
+                    <div class="portrait-orbit orbit-one" aria-hidden="true"></div>
+                    <div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+                    <div class="stack-tag tag-node" aria-hidden="true">Node.js</div>
+                    <div class="stack-tag tag-react" aria-hidden="true">React</div>
                 </div>
             </div>
             <div class="container scroll-cue"><span>Scroll to explore</span><i></i></div>
@@ -62,8 +64,9 @@
             <div class="container section-grid">
                 <p class="section-label">01 — About</p>
                 <div class="content-column">
-                    <p class="display-copy">Good digital products feel simple because every technical decision behind them is intentional.</p>
+                    <h2 class="display-copy">Good digital products feel simple because every technical decision behind them is intentional.</h2>
                     <p class="body-copy">I bring frontend and backend work together to create useful, maintainable web applications. From planning data structures and APIs to delivering refined, responsive interfaces, I care about the quality of the complete experience.</p>
+                    <p class="body-copy">I’m completing a B.S. in Information Technology at the University of Punjab, Lahore, and I’m looking for a full-stack or backend development role where I can keep learning while building real products.</p>
                     <div class="profile-facts">
                         <div><span>Based in</span><strong>Gujranwala, Pakistan</strong></div>
                         <div><span>Speciality</span><strong>Full-stack &amp; backend development</strong></div>
@@ -76,14 +79,14 @@
         <section class="section expertise-section" id="skills">
             <div class="container">
                 <div class="section-grid heading-grid">
-                    <p class="section-label">02 — Expertise</p>
+                    <p class="section-label">02 — Skills</p>
                     <div class="content-column"><h2>Technology that supports the product, not the other way around.</h2><p class="body-copy">A practical toolkit for designing and delivering complete web experiences.</p></div>
                 </div>
                 <div class="expertise-grid">
-                    <article class="expertise-card"><span class="card-number">01</span><h3>Backend systems</h3><p>Node.js, Express.js, Django, RESTful APIs, JWT authentication, and role-based access control.</p></article>
-                    <article class="expertise-card"><span class="card-number">02</span><h3>Frontend development</h3><p>React, Next.js, JavaScript, TypeScript, responsive UI design, and accessible interface patterns.</p></article>
+                    <article class="expertise-card"><span class="card-number">01</span><h3>Frontend development</h3><p>HTML5, CSS3, JavaScript, TypeScript, React, Next.js, and responsive, accessible interface design.</p></article>
+                    <article class="expertise-card"><span class="card-number">02</span><h3>Backend systems</h3><p>Python (Django), Node.js, Express.js, RESTful APIs, JWT authentication, and role-based access control.</p></article>
                     <article class="expertise-card"><span class="card-number">03</span><h3>Data &amp; infrastructure</h3><p>PostgreSQL, Prisma ORM, Firebase, relational data modelling, and API integration.</p></article>
-                    <article class="expertise-card"><span class="card-number">04</span><h3>Product workflow</h3><p>Git, GitHub, WebSockets, testing, debugging, CI/CD concepts, and Agile development.</p></article>
+                    <article class="expertise-card"><span class="card-number">04</span><h3>Tools &amp; workflow</h3><p>Git, GitHub, WebSockets, testing, debugging, CI/CD concepts, and Agile development.</p></article>
                 </div>
             </div>
         </section>
@@ -92,7 +95,8 @@
             <div class="container section-grid">
                 <p class="section-label">03 — Education</p>
                 <article class="education-card">
-                    <div><p class="education-date">Expected graduation · 2026</p><h2>Bachelor of Science in <em>Information Technology</em></h2></div>
+                    <div><!-- TODO: confirm your real start year -->
+                    <p class="education-date">Study period · 2022 – 2026</p><h2>Bachelor of Science in <em>Information Technology</em></h2></div>
                     <div class="education-footer"><p>University of Punjab, Lahore</p><p><span>CGPA</span> 2.71 / 4.0</p></div>
                 </article>
             </div>
@@ -115,7 +119,8 @@
                     </article>
                     <article class="project-card">
                         <div class="project-art"><img class="project-screenshot" src="images/Fee-Manager.png" alt="Fee Manager school fee dashboard showing student and payment summaries" loading="lazy" decoding="async"><span class="art-label">03 / Education management</span></div>
-                        <div class="project-copy"><div><p class="project-type">Education management dashboard</p><h3>Fee Manager</h3><p>A school fee-management dashboard for reviewing student records, monitoring fee collections, and tracking payment status.</p></div><div class="project-bottom"><ul class="tech-list"><li>Student records</li><li>Fee tracking</li><li>Payment status</li><li>Collection overview</li></ul></div></div>
+                        <div class="project-copy"><div><p class="project-type">Education management dashboard</p><h3>Fee Manager</h3><p>A school fee-management dashboard for reviewing student records, monitoring fee collections, and tracking payment status.</p></div><div class="project-bottom"><!-- TODO: replace these tags with the technologies you used (the brief asks for technologies) -->
+                        <ul class="tech-list"><li>React.js</li><li>Postgre Sql</li><li>Django</li></ul></div></div>
                     </article>
                 </div>
             </div>
@@ -123,19 +128,38 @@
 
         <section class="section contact-section" id="contact">
             <div class="container contact-grid">
-                <div class="contact-copy"><p class="section-label">05 — Contact</p><h2>Let’s build something <em>meaningful.</em></h2><p class="body-copy">I’m available for full-stack and backend opportunities, freelance projects, and thoughtful collaborations.</p><a class="email-link" href="mailto:alambutt835@gmail.com">alambutt835@gmail.com <span>↗</span></a><div class="social-links"><a href="https://linkedin.com/in/afaq-alam-397399284" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/alam532" target="_blank" rel="noopener noreferrer">GitHub</a><span>+92 300-6617711</span></div></div>
+                <div class="contact-copy"><p class="section-label">05 — Contact</p><h2>Let’s build something <em>meaningful.</em></h2><p class="body-copy">I’m available for full-stack and backend opportunities, freelance projects, and thoughtful collaborations.</p><a class="email-link" href="mailto:alambutt835@gmail.com">alambutt835@gmail.com <span>↗</span></a><ul class="contact-details"><li><strong>Phone: </strong><a href="tel:+923006617711">+92 300-6617711</a></li><li><strong>Location: </strong>Gujranwala, Pakistan</li></ul><div class="social-links"><a href="https://www.linkedin.com/in/afaq-alam121" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/alam532" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
                 <form class="contact-form" action="#" method="post">
-                    <label>Name<input type="text" name="name" placeholder="Your name"></label>
-                    <label>Email<input type="email" name="email" placeholder="you@example.com"></label>
+                    <label>Name<input type="text" name="name" placeholder="Your name" autocomplete="name" required></label>
+                    <label>Email<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
                     <label>Subject<input type="text" name="subject" placeholder="How can I help?"></label>
-                    <label>Message<textarea name="message" rows="4" placeholder="Tell me a little about your project."></textarea></label>
+                    <label>Message<textarea name="message" rows="4" placeholder="Tell me a little about your project." required></textarea></label>
                     <button class="button button-dark" type="submit">Send message <span>↗</span></button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
                 </form>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer"><div class="container footer-wrap"><a class="brand" href="#home"><span class="brand-mark">A</span><span>Afaq Alam</span></a><p>© 2026 Afaq Alam. Built with HTML &amp; CSS.</p><a href="#home">Back to top ↑</a></div></footer>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <a class="brand" href="#home"><span class="brand-mark">A</span><span>Afaq Alam</span></a>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/afaq-alam121" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/alam532" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:alambutt835@gmail.com">Email</a>
+            </div>
+            <p class="footer-copy">© 2026 Afaq Alam. Built with HTML, CSS and a little JavaScript.</p>
+        </div>
+    </footer>
     <script>
         const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (!prefersReducedMotion && "IntersectionObserver" in window) {
@@ -167,6 +191,19 @@
                     });
                 });
             }
+        }
+
+        const contactForm = document.querySelector(".contact-form");
+        const formStatus = document.querySelector(".form-status");
+        if (contactForm && formStatus) {
+            contactForm.addEventListener("submit", (event) => {
+                event.preventDefault();
+                const data = new FormData(contactForm);
+                const subject = encodeURIComponent(data.get("subject") || "Portfolio enquiry");
+                const body = encodeURIComponent(`Name: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`);
+                formStatus.textContent = "Opening your email app…";
+                window.location.href = `mailto:alambutt835@gmail.com?subject=${subject}&body=${body}`;
+            });
         }
     </script>
 </body>

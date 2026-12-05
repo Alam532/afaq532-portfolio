@@ -1,3 +1,4 @@
+
 :root {
     --ink: #15231d;
     --ink-soft: #25352d;
@@ -352,6 +353,23 @@ body {
 .contact-form input, .contact-form textarea { padding: 11px 0; }
 .contact-form input:focus, .contact-form textarea:focus { border-bottom-color: #789b10; box-shadow: 0 1px #789b10; }
 .site-footer { border-top-color: rgba(17, 29, 26, .09); }
+
+/* Footer */
+.footer-wrap { flex-wrap: wrap; align-items: center; justify-content: space-between; min-height: 0; padding: 28px 0 22px; gap: 18px 36px; }
+.footer-nav, .footer-social { display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 700; }
+.footer-nav a, .footer-social a { color: var(--ink); transition: color .2s, border-color .2s; }
+.footer-nav a:hover, .footer-social a:hover { color: #719700; }
+.footer-copy { flex-basis: 100%; margin: 0; padding-top: 18px; border-top: 1px solid var(--line); }
+
+@media (max-width: 650px) {
+    .footer-wrap { flex-direction: column; align-items: center; padding: 32px 0 24px; gap: 24px; text-align: center; }
+    .footer-nav { display: grid; width: 100%; grid-template-columns: repeat(3, 1fr); justify-items: center; gap: 14px 12px; font-size: 13px; }
+    .footer-nav a { padding: 4px 0; }
+    .footer-social { width: 100%; justify-content: center; gap: 10px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; }
+    .footer-social a { padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--warm-white); }
+    .footer-social a:hover { border-color: #92ae31; }
+    .footer-copy { flex-basis: auto; padding-top: 0; border-top: 0; font-size: 12px; line-height: 1.6; }
+}
 
 a, button, input, textarea { -webkit-tap-highlight-color: transparent; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #92ae31; outline-offset: 4px; }
